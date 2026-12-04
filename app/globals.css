@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #292929;
+  --color-surface: #f8f6f1;
+  --color-ivory: #f2eee5;
+  --color-gold: #c9a04a;
+  --color-gold-rich: #b58a35;
+  --color-charcoal: #242323;
+  --color-muted: #77736c;
+  --color-border: #e1dfdd;
+  --font-sans: var(--font-body), sans-serif;
+  --font-serif: var(--font-display), Georgia, serif;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth bg-background;
+  }
+  body {
+    @apply overflow-x-clip bg-background font-sans text-[15px] leading-relaxed text-foreground antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-normal text-balance;
+  }
+  h1 em,
+  h2 em,
+  h3 em {
+    @apply text-gold;
+  }
+  ::selection {
+    @apply bg-gold text-charcoal;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-gold;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
