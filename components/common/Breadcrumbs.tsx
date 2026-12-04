@@ -11,11 +11,11 @@ export function Breadcrumbs({
   return (
     <nav
       aria-label="Breadcrumb"
-      className={`mb-5 text-[11px] tracking-wider uppercase ${className}`}
+      className={`mb-3 text-[11px] tracking-wider uppercase ${className}`}
     >
       <ol className="flex flex-wrap items-center gap-1.5">
         <li>
-          <Link href="/" className="hover:text-gold">
+          <Link href="/" className="inline-block py-2 hover:text-gold">
             Home
           </Link>
         </li>
@@ -23,7 +23,7 @@ export function Breadcrumbs({
           <li key={label} className="flex items-center gap-1.5">
             <ChevronRight size={12} aria-hidden="true" />
             {href ? (
-              <Link href={href} className="hover:text-gold">
+              <Link href={href} className="inline-block py-2 hover:text-gold">
                 {label}
               </Link>
             ) : (

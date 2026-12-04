@@ -93,7 +93,7 @@ export default function HotelsPage() {
       <section
         className={`${sectionPad} grid items-center gap-10 bg-surface md:grid-cols-2 lg:gap-20`}
       >
-        <Photo src={finchHero.src} alt={finchHero.alt} className="aspect-4/5" />
+        <Photo src={finchHero.src} alt={finchHero.alt} className="aspect-4/3" />
         <Reveal>
           <span className={eyebrow}>By Revaantra SS Hospitality</span>
           <h2 className={h2}>Hotel Finch Grand</h2>

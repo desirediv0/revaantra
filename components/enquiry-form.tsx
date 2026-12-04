@@ -127,7 +127,7 @@ export function EnquiryForm({ defaultHotel = 'Hotel Finch Grand' }: { defaultHot
         </label>
       </div>
       <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-        <button className={`${button.dark} w-full sm:w-auto`} type="submit">
+        <button className={`${button.dark} w-full sm:w-auto sm:shrink-0`} type="submit">
           {hotel === 'Hotel Park Prime' && !parkPrimeContact.whatsApp
             ? 'Enquiry channel pending'
             : 'Prepare enquiry'}{' '}

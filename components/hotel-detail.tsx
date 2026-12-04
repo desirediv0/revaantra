@@ -65,7 +65,7 @@ function ListPanel({ title, items, note }: { title: string; items: string[]; not
     <div className="border-t border-gold bg-surface p-5 md:p-8">
       <h3 className="mb-1.5 text-2xl">{title}</h3>
       {note && <p className="text-xs text-muted">{note}</p>}
-      <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+      <ul className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-1 xl:grid-cols-2">
         {items.map((item) => (
           <li key={item} className="flex gap-2 text-[13px] text-muted">
             <Check size={15} className="mt-0.5 shrink-0 text-gold" />

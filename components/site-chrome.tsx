@@ -243,7 +243,7 @@ export function Navbar() {
 }
 
 const column =
-  'flex min-w-0 flex-col items-start gap-3 text-xs [&_a]:break-all [&_a]:text-white/75 [&_a:hover]:text-gold'
+  'flex min-w-0 flex-col items-start gap-1 text-xs [&_a]:py-2 [&_a]:break-all [&_a]:text-white/75 [&_a:hover]:text-gold'
 const columnTitle = 'mb-2 text-[10px] font-semibold tracking-[0.16em] text-gold uppercase'
 
 export function Footer() {

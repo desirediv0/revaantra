@@ -8,7 +8,7 @@ export const body = 'max-w-lg text-sm leading-loose text-muted'
 export const cover = 'object-cover'
 export const zoom = 'object-cover transition-transform duration-700 group-hover:scale-105'
 export const textLink =
-  'relative inline-flex w-fit items-center gap-2 py-1.5 text-[11px] font-semibold tracking-wider uppercase after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-gold after:transition-transform hover:after:origin-left hover:after:scale-x-100'
+  'relative inline-flex w-fit items-center gap-2 py-2.5 text-[11px] font-semibold tracking-wider uppercase after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-gold after:transition-transform hover:after:origin-left hover:after:scale-x-100'
 export const caption =
   'absolute inset-x-0 bottom-0 bg-linear-to-t from-black/70 to-transparent px-3 pt-8 pb-3 text-[10px] tracking-widest text-white uppercase md:px-4'
 

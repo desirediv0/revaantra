@@ -9,8 +9,14 @@ import { caption, zoom } from '@/lib/styles'
 
 type Item = { src: string; alt: string; label: string }
 
-// repeats every five photos; dense flow fills the gaps
-const tiles = ['col-span-2 row-span-2', 'md:col-span-2', '', 'md:col-span-2', 'md:row-span-2']
+// repeats every five photos; each row stretches to the full width
+const tiles = [
+  'h-64 basis-full sm:h-[170px] md:basis-[46%] lg:h-[240px]',
+  'basis-[40%] md:basis-[30%]',
+  'basis-[40%] md:basis-[18%]',
+  'basis-[40%] md:basis-[22%]',
+  'basis-[40%] md:basis-[34%]',
+]
 const control =
   'grid size-11 cursor-pointer place-items-center border border-white/30 text-white hover:border-gold hover:text-gold'
 
@@ -32,11 +38,11 @@ export function ImageGallery({ images }: { images: Item[] }) {
 
   return (
     <>
-      <div className="grid grid-flow-dense auto-rows-[130px] grid-cols-2 gap-2 sm:auto-rows-[170px] md:grid-cols-4 md:gap-3.5 lg:auto-rows-[200px]">
+      <div className="flex flex-wrap gap-2 md:gap-3.5">
         {images.map((image, index) => (
           <Reveal
             key={image.src}
-            className={`group relative overflow-hidden bg-surface ${tiles[index % 5]}`}
+            className={`group relative grow overflow-hidden bg-surface ${index % 5 ? 'h-[130px] sm:h-[170px] lg:h-[240px]' : ''} ${tiles[index % 5]}`}
           >
             <button
               type="button"
